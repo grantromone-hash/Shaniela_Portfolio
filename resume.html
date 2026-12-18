@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="seminar.html">Seminar Assignment</a></li>
+      <li><a href="moments.html">Seminar Moments</a></li>
+      <li><a href="reflection.html">Reflection on Learning</a></li>
+      <li><a href="resume.html" class="active">Resume</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="card">
+      <h1>Resume</h1>
+      <p>View my resume below or download a copy.</p>
+
+      <a class="button" href="resume.pdf" download>Download Resume (PDF)</a>
+
+      <!-- The resume.pdf file must be in the same folder as this page -->
+      <iframe class="pdf-viewer" src="resume.pdf" title="My resume">
+        <p>Your browser can't display the PDF. <a href="resume.pdf">Open it here</a>.</p>
+      </iframe>
+    </section>
+  </main>
+
+  <footer>&copy; 2026 Shanielia Hamilton</footer>
+
+</body>
+</html>
